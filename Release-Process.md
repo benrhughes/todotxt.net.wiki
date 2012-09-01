@@ -7,6 +7,8 @@
 6. Rename msi to include version number
 7. Upload msi to github
 8. Update updates.xml with the new version number
-9. Commit changes to dev 
-10. Merge dev into master
-11. Push dev and master to github
+9. git commit -am "Preparing release X.X.X"
+10. git checkout master
+1. git merge dev
+11. git push origin dev
+12. git push origin master
