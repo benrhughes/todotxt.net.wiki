@@ -1,1 +1,1 @@
-[Release Process](Release-Process)
+[Release Process](wiki/Release-Process)
