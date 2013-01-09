@@ -4,8 +4,7 @@
 3. Run unit tests
 4. Update the installer's version number
 5. Build the installer (in Release mode)
-6. Rename msi to include version number
-7. Upload msi to github
+7. scp file to hughesoft.com/todotxt.net
 8. Update updates.xml with the new version number
 9. git commit -am "Preparing release X.X.X"
 10. git checkout master
