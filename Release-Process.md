@@ -9,5 +9,4 @@
 9. git commit -am "Preparing release X.X.X"
 10. git checkout master
 1. git merge dev
-11. git push origin dev
-12. git push origin master
+11. git push origin
