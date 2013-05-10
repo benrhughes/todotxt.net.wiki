@@ -1,0 +1,13 @@
+Thanks for your interest in todotxt.net! This is a brief guide that should help you if you're interested in contributing to the project.
+
+The best place to look for tasks that need doing is the [github issues list](https://github.com/benrhughes/todotxt.net/issues). The issues labelled with either Bug or Feature are ones that have been vetted and are ready to be worked on. Take a look through and see if anything interests you.
+
+If you haven't set up your dev environment yet, Visual Studio Express is free and is all you need. 
+
+If you're not familiar with Git and Github, http://git-scm.com/book/en/Getting-Started-Git-Basics and https://help.github.com/articles/fork-a-repo are good places to start. 
+
+There are quite a few tests for the ToDoLib code (which interacts with the todo.txt file). If you make any changes to ToDoLib please make sure the existing tests pass and add in tests that cover your changes. For that you'll need [NUnit](http://www.nunit.org/).
+
+Before you submit a pull request, please have a look at the diff of the files. If the entire file has been changed because of whitespace or formatting issues I'll reject the pull request. Unfortunately I've been burnt in the past by accepting code where significant bugs were hidden by a messy diff.
+
+Thanks again for your interest.
