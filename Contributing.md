@@ -10,4 +10,6 @@ There are quite a few tests for the ToDoLib code (which interacts with the todo.
 
 Before you submit a pull request, please have a look at the diff of the files. If the entire file has been changed because of whitespace or formatting issues I'll reject the pull request. Unfortunately I've been burnt in the past by accepting code where significant bugs were hidden by a messy diff.
 
+Please try and follow the general coding style in the app. It's not as consistent as I'd like as I've been fairly lenient in the requests I've accepted, but it should be (gradually!) improving.
+
 Thanks again for your interest.
