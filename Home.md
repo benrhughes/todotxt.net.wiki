@@ -1,2 +1,2 @@
-* [Contributing to todotxt.net](Contributing)
-* [Release Process](Release-Process)
+* [Contributing to todotxt.net](wiki/Contributing)
+* [Release Process](wiki/Release-Process)
