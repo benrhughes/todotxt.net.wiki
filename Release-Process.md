@@ -1,10 +1,8 @@
 1. git checkout dev 
 1. Update SharedAssemblyInfo.cs with the new version number
-2. Build the solution
+2. Build the solution in Release mode
 3. Run unit tests
-4. Update the installer's version number
-5. Build the installer (in Release mode)
-3. mv todotxt.msi todotxt_version.msi
+5. Build the installer with Inno
 7. scp file to benrhughes.com/var/www/tdtn/
 7. ln -s todotxt_version.msi todotxt.msi
 8. Update updates.xml with the new version number
