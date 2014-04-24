@@ -4,7 +4,7 @@
 3. Run unit tests
 5. Build the installer with Create-Installer.bat
 8. Update updates.xml with the new version number
-9. git commit -am "Preparing release X.X.X"
+9. git commit -am "Release X.X.X"
 1. git checkout master
 1. git merge dev
 0. git tag vX.X.X
