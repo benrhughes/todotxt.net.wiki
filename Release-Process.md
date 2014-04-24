@@ -1,6 +1,6 @@
 1. git checkout dev 
 1. Update SharedAssemblyInfo.cs with the new version number
-2. Build the solution in Release mode
+2. Build the solution
 3. Run unit tests
 5. Build the installer with Inno
 8. Update updates.xml with the new version number
