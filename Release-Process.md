@@ -1,4 +1,5 @@
 1. git checkout dev 
+1. git pull origin dev
 1. Update SharedAssemblyInfo.cs with the new version number
 2. Build the solution
 3. Run unit tests
