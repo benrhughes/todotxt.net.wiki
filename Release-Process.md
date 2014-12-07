@@ -11,4 +11,4 @@
 0. git tag vX.X.X
 1. git push origin
 1. git push origin --tags
-1. Upload installer and portable zip to the X.X.X github release page 
+1. Upload installer and portable zip to the X.X.X github [release page](https://github.com/benrhughes/todotxt.net/releases)
