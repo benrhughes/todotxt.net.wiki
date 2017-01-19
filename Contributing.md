@@ -2,6 +2,8 @@ Thanks for your interest in todotxt.net! This is a brief guide that should help 
 
 The best place to look for tasks that need doing is the [github issues list](https://github.com/benrhughes/todotxt.net/issues). The issues labelled with either Bug or Feature are ones that have been vetted and are ready to be worked on. Take a look through and see if anything interests you.
 
+Before starting on a completely new feature, please *create an issue* to get approval from one of the maintainers. Unless we have pre-approved the work, it's likely that your change *will not be accepted*.
+
 If you haven't set up your dev environment yet, Visual Studio Express is free and is all you need. 
 
 If you're not familiar with Git and Github, http://git-scm.com/book/en/Getting-Started-Git-Basics and https://help.github.com/articles/fork-a-repo are good places to start. 
