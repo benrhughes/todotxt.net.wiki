@@ -14,7 +14,7 @@
 * F: filter tasks (free*text, one filter condition per line)
 * I: set priority
 * 0: clear filter
-* 1*9: apply numbered filter preset
+* 1-9: apply numbered filter preset
 * . or F5: reload tasks from file
 * ?: show help
 * Alt+Up: increase priority
@@ -40,19 +40,19 @@
 
 ## Due date syntax
 
-* due:2012*09*28
+* due:2012-09-28
 * due:today
 * due:tomorrow
 * due:friday
 
 ## Filtering
 
-* one free*text filter per line
+* one free-text filter per line
 * filters are AND'd together
-* to exclude a term, start the line with a '*', eg *@work
+* to exclude a term, start the line with a '-', eg *@work
 * due date filtering: due:today, due:past, due:future 
     or due:active (today and past)
-* precede due date filter with a '*' to produce the opposite due date filter
+* precede due date filter with a '-' to produce the opposite due date filter
 * filter by completion: DONE, *DONE (case sensitive)
 * press Enter twice, or press Control+Enter, to save and close the filter
-* set filter case sensistivity under File *&gt; Options...
+* set filter case sensistivity under File -&gt; Options...
