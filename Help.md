@@ -25,7 +25,7 @@
 * Ctrl+Alt+Left/Right: remove due date
 * Ctrl+C: copy task to clipboard
 * Ctrl+Shift+C: copy task to edit field
-* Win+Alt+T: hide/unhide windows
+* Ctrl-Alt-M: hide/unhide windows
 
 ## Sorting shortcuts
 
