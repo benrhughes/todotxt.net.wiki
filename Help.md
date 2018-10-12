@@ -49,10 +49,10 @@
 
 * one free-text filter per line
 * filters are AND'd together
-* to exclude a term, start the line with a '-', eg *@work
+* to exclude a term, start the line with a '-', eg *@work (do you not mean -@work)
 * due date filtering: due:today, due:past, due:future 
     or due:active (today and past)
 * precede due date filter with a '-' to produce the opposite due date filter
 * filter by completion: DONE, *DONE (case sensitive)
 * press Enter twice, or press Control+Enter, to save and close the filter
-* set filter case sensistivity under File -&gt; Options...
+* set filter case sensitivity under File -&gt; Options...
